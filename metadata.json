@@ -1,0 +1,8 @@
+{
+  "name": "Annie Stores",
+  "description": "A high-end, Temu-inspired online marketplace for premium female shoes and sneakers, featuring an AI shopping assistant and an addictive explore feed.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
